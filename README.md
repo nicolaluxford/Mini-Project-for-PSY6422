@@ -22,7 +22,7 @@ library(plotly)
 library(naniar)
 library(ggplot2)
 
-##Link
+## Link
 [Mini Project link](https://nicolaluxford.github.io/Mini-Project-for-PSY6422/)
 
 
